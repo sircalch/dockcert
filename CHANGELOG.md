@@ -1,9 +1,9 @@
 # Changelog
 
-## Unreleased
+## 1.2.3 (2026-12-22)
 
 ### Added
-- `validation/revision_jcamd_2026-12/`: scripts and small result tables for the additional analyses made in the December 2026 revision of the paper (ten-seed redocking, smina/Vinardo, PoseBusters, three LIT-PCBA targets, symmetry and metal/cofactor strata, rounded-score coverage, kainate and 1YV3 tests). No change to the package.
+- `validation/revision_jcamd_2026-12/`: scripts and small result tables for the additional analyses made in the December 2026 revision of the paper (ten-seed redocking, smina/Vinardo, PoseBusters, three LIT-PCBA targets, symmetry and metal/cofactor strata, rounded-score coverage, kainate and 1YV3 tests). No change to the package code; the release archives these scripts with their own citable DOI.
 
 ## 1.2.2 (2026-11-20)
 
