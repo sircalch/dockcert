@@ -1,0 +1,1036 @@
+{
+ "summary": {
+  "n_entries": 85,
+  "n_pfam": 77,
+  "n_organisms": 30,
+  "ec_first_level_counts": {
+   "3": 26,
+   "2": 31,
+   "1": 11,
+   "4": 4,
+   "6": 2
+  },
+  "n_entries_with_pfam": 80,
+  "n_entries_with_ec": 72,
+  "heavy_atoms_min_max_median": [
+   10,
+   41,
+   23
+  ],
+  "macrocycles_ring_gt8": []
+ },
+ "per_entry": [
+  {
+   "id": "1G9V",
+   "pfam": [
+    "PF00042"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1GKC",
+   "pfam": [
+    "PF00413"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1GM8",
+   "pfam": [
+    "PF01804"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Escherichia coli"
+   ]
+  },
+  {
+   "id": "1GPK",
+   "pfam": [
+    "PF00135"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Tetronarce californica"
+   ]
+  },
+  {
+   "id": "1HNN",
+   "pfam": [
+    "PF01234"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1HP0",
+   "pfam": [],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Trypanosoma vivax"
+   ]
+  },
+  {
+   "id": "1HQ2",
+   "pfam": [
+    "PF01288"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Escherichia coli"
+   ]
+  },
+  {
+   "id": "1HVY",
+   "pfam": [
+    "PF00303"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1HWI",
+   "pfam": [
+    "PF00368"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1HWW",
+   "pfam": [
+    "PF01074",
+    "PF07748",
+    "PF09261",
+    "PF18230",
+    "PF21260"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Drosophila melanogaster"
+   ]
+  },
+  {
+   "id": "1IA1",
+   "pfam": [
+    "PF00186"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Candida albicans"
+   ]
+  },
+  {
+   "id": "1IG3",
+   "pfam": [
+    "PF04263",
+    "PF04265"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ]
+  },
+  {
+   "id": "1J3J",
+   "pfam": [
+    "PF00303"
+   ],
+   "ec1": [
+    "1",
+    "2"
+   ],
+   "organisms": [
+    "Plasmodium falciparum"
+   ]
+  },
+  {
+   "id": "1JD0",
+   "pfam": [
+    "PF00194"
+   ],
+   "ec1": [
+    "4"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1JJE",
+   "pfam": [],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Pseudomonas aeruginosa"
+   ]
+  },
+  {
+   "id": "1JLA",
+   "pfam": [
+    "PF00075",
+    "PF00078",
+    "PF06815",
+    "PF06817"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "HIV-1 M:B_HXB2R"
+   ]
+  },
+  {
+   "id": "1K3U",
+   "pfam": [
+    "PF00290",
+    "PF00291"
+   ],
+   "ec1": [
+    "4"
+   ],
+   "organisms": [
+    "Salmonella enterica subsp. enterica serovar Typhimurium"
+   ]
+  },
+  {
+   "id": "1KE5",
+   "pfam": [
+    "PF00069"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1KZK",
+   "pfam": [
+    "PF00077"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Human immunodeficiency virus"
+   ]
+  },
+  {
+   "id": "1L2S",
+   "pfam": [
+    "PF00144"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Escherichia coli"
+   ]
+  },
+  {
+   "id": "1L7F",
+   "pfam": [
+    "PF00064"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Influenza A virus"
+   ]
+  },
+  {
+   "id": "1LPZ",
+   "pfam": [
+    "PF00089",
+    "PF14670"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1LRH",
+   "pfam": [
+    "PF02041"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Zea mays"
+   ]
+  },
+  {
+   "id": "1M2Z",
+   "pfam": [
+    "PF00104"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1MEH",
+   "pfam": [
+    "PF00478"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Tritrichomonas suis"
+   ]
+  },
+  {
+   "id": "1MMV",
+   "pfam": [
+    "PF02898"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Rattus norvegicus"
+   ]
+  },
+  {
+   "id": "1MZC",
+   "pfam": [
+    "PF00432",
+    "PF01239",
+    "PF43821"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1N1M",
+   "pfam": [
+    "PF00326",
+    "PF00930"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1N2J",
+   "pfam": [
+    "PF02569"
+   ],
+   "ec1": [
+    "6"
+   ],
+   "organisms": [
+    "Mycobacterium tuberculosis"
+   ]
+  },
+  {
+   "id": "1N2V",
+   "pfam": [
+    "PF01702"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Zymomonas mobilis"
+   ]
+  },
+  {
+   "id": "1N46",
+   "pfam": [
+    "PF00104"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1NAV",
+   "pfam": [],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1OF1",
+   "pfam": [
+    "PF00693"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Human alphaherpesvirus 1 strain 17"
+   ]
+  },
+  {
+   "id": "1OF6",
+   "pfam": [
+    "PF00793"
+   ],
+   "ec1": [
+    "2",
+    "4"
+   ],
+   "organisms": [
+    "Saccharomyces cerevisiae"
+   ]
+  },
+  {
+   "id": "1OPK",
+   "pfam": [
+    "PF00017",
+    "PF00018",
+    "PF07714"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ]
+  },
+  {
+   "id": "1OQ5",
+   "pfam": [
+    "PF00194"
+   ],
+   "ec1": [
+    "4"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1OWE",
+   "pfam": [
+    "PF00089"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1OYT",
+   "pfam": [
+    "PF00089"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Hirudo medicinalis",
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1P2Y",
+   "pfam": [
+    "PF00067"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Pseudomonas putida"
+   ]
+  },
+  {
+   "id": "1P62",
+   "pfam": [
+    "PF01712"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ]
+  },
+  {
+   "id": "1PMN",
+   "pfam": [
+    "PF00069"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1Q1G",
+   "pfam": [
+    "PF01048"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Plasmodium falciparum 3D7"
+   ]
+  },
+  {
+   "id": "1Q41",
+   "pfam": [
+    "PF00069"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1Q4G",
+   "pfam": [
+    "PF03098"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Ovis aries"
+   ]
+  },
+  {
+   "id": "1R1H",
+   "pfam": [
+    "PF01431",
+    "PF05649",
+    "PF33414"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1R55",
+   "pfam": [
+    "PF01421"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1R58",
+   "pfam": [
+    "PF00557"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1R9O",
+   "pfam": [
+    "PF00067"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1S19",
+   "pfam": [
+    "PF00104"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1S3V",
+   "pfam": [
+    "PF00186"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1SG0",
+   "pfam": [
+    "PF02525"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1SJ0",
+   "pfam": [
+    "PF00104"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1SQ5",
+   "pfam": [
+    "PF00485"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Escherichia coli"
+   ]
+  },
+  {
+   "id": "1SQN",
+   "pfam": [
+    "PF00104"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1T40",
+   "pfam": [
+    "PF00248"
+   ],
+   "ec1": [
+    "1"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1T46",
+   "pfam": [
+    "PF07714"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1T9B",
+   "pfam": [
+    "PF00205",
+    "PF02775",
+    "PF02776"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Saccharomyces cerevisiae"
+   ]
+  },
+  {
+   "id": "1TOW",
+   "pfam": [
+    "PF00061"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1TT1",
+   "pfam": [
+    "PF00060",
+    "PF10613"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Rattus norvegicus"
+   ]
+  },
+  {
+   "id": "1TZ8",
+   "pfam": [
+    "PF00576"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1U1C",
+   "pfam": [
+    "PF01048"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Escherichia coli"
+   ]
+  },
+  {
+   "id": "1U4D",
+   "pfam": [
+    "PF07714"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1UML",
+   "pfam": [
+    "PF00962"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Bos taurus"
+   ]
+  },
+  {
+   "id": "1UNL",
+   "pfam": [
+    "PF00069"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1UOU",
+   "pfam": [
+    "PF00591",
+    "PF02885",
+    "PF07831"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1V0P",
+   "pfam": [
+    "PF00069"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Plasmodium falciparum"
+   ]
+  },
+  {
+   "id": "1V48",
+   "pfam": [
+    "PF01048"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Bos taurus"
+   ]
+  },
+  {
+   "id": "1V4S",
+   "pfam": [
+    "PF00349",
+    "PF03727"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1VCJ",
+   "pfam": [
+    "PF00064"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Influenza B virus (B/Lee/1940)"
+   ]
+  },
+  {
+   "id": "1W1P",
+   "pfam": [],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Serratia marcescens"
+   ]
+  },
+  {
+   "id": "1W2G",
+   "pfam": [
+    "PF02223"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Mycobacterium tuberculosis"
+   ]
+  },
+  {
+   "id": "1X8X",
+   "pfam": [
+    "PF00579"
+   ],
+   "ec1": [
+    "6"
+   ],
+   "organisms": [
+    "Escherichia coli"
+   ]
+  },
+  {
+   "id": "1XM6",
+   "pfam": [
+    "PF00233"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1XOQ",
+   "pfam": [
+    "PF00233"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1XOZ",
+   "pfam": [
+    "PF00233"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1Y6B",
+   "pfam": [
+    "PF07714"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1YGC",
+   "pfam": [
+    "PF00089",
+    "PF14670"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "1YQY",
+   "pfam": [
+    "PF07737"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Bacillus anthracis"
+   ]
+  },
+  {
+   "id": "1YV3",
+   "pfam": [
+    "PF00063",
+    "PF02736"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Dictyostelium discoideum"
+   ]
+  },
+  {
+   "id": "1YVF",
+   "pfam": [],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Orthohepacivirus hominis"
+   ]
+  },
+  {
+   "id": "1YWR",
+   "pfam": [
+    "PF00069"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Mus musculus"
+   ]
+  },
+  {
+   "id": "1Z95",
+   "pfam": [
+    "PF00104"
+   ],
+   "ec1": [],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "2BM2",
+   "pfam": [
+    "PF00089"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "2BR1",
+   "pfam": [
+    "PF00069"
+   ],
+   "ec1": [
+    "2"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  },
+  {
+   "id": "2BSM",
+   "pfam": [
+    "PF13589"
+   ],
+   "ec1": [
+    "3"
+   ],
+   "organisms": [
+    "Homo sapiens"
+   ]
+  }
+ ]
+}
