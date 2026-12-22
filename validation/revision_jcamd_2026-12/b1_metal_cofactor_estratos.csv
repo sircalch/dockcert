@@ -1,0 +1,8 @@
+grupo,n,top1,top1_rate,ci_lo,ci_hi,best9,best9_rate
+todos,85,52,0.612,0.5,0.716,70,0.824
+con metal,35,21,0.6,0.421,0.761,30,0.857
+sin metal,50,31,0.62,0.472,0.753,40,0.8
+con cofactor organico,18,11,0.611,0.357,0.827,14,0.778
+sin cofactor organico,67,41,0.612,0.485,0.729,56,0.836
+sin metal ni cofactor,41,26,0.634,0.469,0.779,34,0.829
+con metal o cofactor,44,26,0.591,0.432,0.737,36,0.818

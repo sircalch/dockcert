@@ -1,0 +1,9 @@
+estrato,rango,n,top1_dockcert,top1_naive,delta,success_dockcert,ci_lo,ci_hi,best9_dockcert,success_best9
+n_aut (automorfismos),1-1,19,11,11,0,0.579,0.335,0.797,16,0.842
+n_aut (automorfismos),2-3,19,12,10,2,0.632,0.384,0.837,16,0.842
+n_aut (automorfismos),4-11,40,25,22,3,0.625,0.458,0.773,32,0.8
+n_aut (automorfismos),>=12,7,4,4,0,0.571,0.184,0.901,6,0.857
+n_heavy (atomos pesados),0-17,20,11,9,2,0.55,0.315,0.769,16,0.8
+n_heavy (atomos pesados),18-25,34,23,21,2,0.676,0.495,0.826,28,0.824
+n_heavy (atomos pesados),26-33,25,15,14,1,0.6,0.387,0.789,21,0.84
+n_heavy (atomos pesados),>=34,6,3,3,0,0.5,0.118,0.882,5,0.833

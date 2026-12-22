@@ -1,0 +1,23 @@
+{
+ "ESR1_ant": {
+  "template": "1xp1",
+  "receptor_atoms": 3954,
+  "actives": 102,
+  "inactives_total": 4948,
+  "inactives_used": 1000
+ },
+ "PPARG": {
+  "template": "1zgy",
+  "receptor_atoms": 4436,
+  "actives": 27,
+  "inactives_total": 5211,
+  "inactives_used": 1000
+ },
+ "TP53": {
+  "template": "2vuk",
+  "receptor_atoms": 3030,
+  "actives": 79,
+  "inactives_total": 4168,
+  "inactives_used": 1000
+ }
+}
